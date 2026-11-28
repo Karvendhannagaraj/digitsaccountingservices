@@ -17,7 +17,7 @@
     /* Sticky Header Scroll State, Back-to-Top Progress & Active Nav Highlight */
     var $header = $("header.main-header");
     var $navLinks = $('#menu a[href^="#"]');
-    var sectionIds = ["#home", "#about_us", "#services", "#why-choose-body", "#contact"];
+    var sectionIds = ["#home", "#about_us", "#services", "#cpa-tax-firms", "#why-choose-body", "#contact"];
     var backToTopBtn = document.getElementById("backToTop");
     var progressCircle = document.querySelector(".back-to-top-progress");
     var ringCircumference = 131.95;
@@ -94,17 +94,30 @@
         }
     });
 
-    /* Plan Selection CTA -> Pre-fill Contact Inquiry */
+    /* Plan Selection CTA -> Select Contact Option & Pre-fill Contact Inquiry */
     $(document).on("click", ".js-select-plan", function () {
         var planName = $(this).data("plan");
+        var optionSelect = document.getElementById("contactOption");
         var messageInput = document.getElementById("contactMessage");
         var nameInput = document.getElementById("contactName");
         var formWrap = document.querySelector(".newsletters-form");
 
+        if (optionSelect && planName) {
+            for (var i = 0; i < optionSelect.options.length; i++) {
+                if (optionSelect.options[i].value === planName) {
+                    optionSelect.selectedIndex = i;
+                    break;
+                }
+            }
+        }
         if (messageInput && planName) {
             var currentVal = (messageInput.value || "").trim();
-            if (!currentVal || currentVal.indexOf("I would like to get started with the ") === 0) {
-                messageInput.value = "Hi, I would like to get started with the " + planName + " bookkeeping plan.";
+            if (!currentVal || currentVal.indexOf("Hi, I would like to get started with the ") === 0 || currentVal.indexOf("Hi, I am interested in partnering under the ") === 0) {
+                if (planName.indexOf("CPA") === 0) {
+                    messageInput.value = "Hi, I am interested in partnering under the " + planName + ".";
+                } else {
+                    messageInput.value = "Hi, I would like to get started with the " + planName + ".";
+                }
             }
         }
         if (formWrap && !prefersReducedMotion) {
