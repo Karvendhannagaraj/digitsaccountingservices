@@ -92,15 +92,26 @@
                         "areaServed": "US",
                         "availableLanguage": "English"
                     },
-                    "hasCredential": {
-                        "@type": "EducationalOccupationalCredential",
-                        "name": "Intuit Academy Bookkeeping Exam",
-                        "credentialCategory": "Bookkeeping Certification",
-                        "recognizedBy": {
-                            "@type": "Organization",
-                            "name": "Intuit Academy"
+                    "hasCredential": [
+                        {
+                            "@type": "EducationalOccupationalCredential",
+                            "name": "Intuit Academy Bookkeeping Exam",
+                            "credentialCategory": "Bookkeeping Certification",
+                            "recognizedBy": {
+                                "@type": "Organization",
+                                "name": "Intuit Academy"
+                            }
+                        },
+                        {
+                            "@type": "EducationalOccupationalCredential",
+                            "name": "Intuit Certified QuickBooks Online ProAdvisor",
+                            "credentialCategory": "QuickBooks Online Certification",
+                            "recognizedBy": {
+                                "@type": "Organization",
+                                "name": "Intuit QuickBooks"
+                            }
                         }
-                    },
+                    ],
                     "hasOfferCatalog": {
                         "@type": "OfferCatalog",
                         "name": "Monthly Bookkeeping Plans",
@@ -188,7 +199,7 @@
 	<!-- Magnific Popup Core Css File -->
 	<link rel="stylesheet" href="css/magnific-popup.css">
 	<!-- Main Custom Css -->
-	<link href="css/custom.css?v=22" rel="stylesheet" media="screen">
+	<link href="css/custom.css?v=25" rel="stylesheet" media="screen">
 	<script>
 		if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
 			document.documentElement.classList.add('js-ready');
@@ -388,12 +399,13 @@
             <!-- Certification Banner Start -->
             <div class="cert-banner-card reveal-up" data-delay="120">
                 <div class="cert-badge-wrap">
-                    <img src="images/cert-intuit-bookkeeping.png" width="92" height="92" loading="lazy" alt="Intuit Academy Bookkeeping Exam Certification Badge">
+                    <img src="images/cert-intuit-bookkeeping.png?v=2" width="124" height="124" loading="lazy" alt="Intuit Academy Bookkeeping Exam Certification Badge">
+                    <img src="images/cert-quickbooks-proadvisor.png?v=2" width="124" height="124" loading="lazy" alt="Intuit Certified QuickBooks Online ProAdvisor Badge">
                 </div>
                 <div class="cert-banner-body">
                     <span class="cert-pill"><i class="fas fa-check-circle" aria-hidden="true"></i> Verified Certification</span>
-                    <h3>Intuit Academy Certified &mdash; Bookkeeping Exam</h3>
-                    <p>Certified in Intuit Academy bookkeeping principles—delivering accurate transaction categorization, clean bank &amp; credit card reconciliations, and dependable monthly financial statements.</p>
+                    <h3>Intuit Certified QuickBooks Online ProAdvisor &amp; Bookkeeping Specialist</h3>
+                    <p>Certified QuickBooks Online ProAdvisor and Intuit Academy Bookkeeping Exam holder—delivering accurate transaction categorization, clean bank &amp; credit card reconciliations, and dependable monthly financial statements.</p>
                 </div>
             </div>
             <!-- Certification Banner End -->
@@ -1004,7 +1016,7 @@
                                                         <div class="icon"><span class="fas fa-globe"></span></div>
                                                         <div class="text">
                                                             100% Remote Bookkeeping<br>
-                                                            Supporting businesses from any location
+                                                            Supporting Businesses Across the USA
                                                         </div>
                                                     </li>
                                                     <li>
