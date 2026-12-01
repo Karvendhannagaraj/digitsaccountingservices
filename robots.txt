@@ -1,8 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /admin/
-Disallow: /cgi-bin/
-Disallow: /tmp/
-Disallow: /junk/
 
 Sitemap: https://bledgerbookkeeping.com/sitemap.xml
