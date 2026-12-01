@@ -430,6 +430,81 @@ header.main-header.is-scrolled .navbar {
 	line-height: 1.5;
 }
 
+/* Certification Banner Card */
+.cert-banner-card {
+	margin-top: 12px;
+	background-color: var(--secondary-color);
+	border: 1px solid var(--divider-color);
+	border-radius: 26px;
+	padding: 26px 32px;
+	display: flex;
+	align-items: center;
+	gap: 24px;
+	box-shadow: 0 10px 26px rgba(1, 41, 77, 0.05);
+	transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.cert-banner-card:hover {
+	transform: translateY(-4px);
+	border-color: var(--accent-color);
+	box-shadow: 0 18px 38px rgba(1, 41, 77, 0.09);
+}
+
+.cert-badge-wrap {
+	flex-shrink: 0;
+}
+
+.cert-badge-wrap img {
+	width: 92px;
+	height: 92px;
+	border-radius: 50%;
+	display: block;
+	filter: drop-shadow(0 8px 18px rgba(1, 41, 77, 0.14));
+	transition: transform 0.35s ease;
+}
+
+.cert-banner-card:hover .cert-badge-wrap img {
+	transform: scale(1.06);
+}
+
+.cert-pill {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 12px;
+	font-weight: 700;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--accent-color);
+	margin-bottom: 6px;
+}
+
+.cert-banner-body h3 {
+	font-size: 21px;
+	font-weight: 700;
+	color: var(--primary-color);
+	margin-bottom: 6px;
+}
+
+.cert-banner-body p {
+	font-size: 15px;
+	line-height: 1.55;
+	color: var(--text-color);
+	margin: 0;
+}
+
+@media only screen and (max-width: 767px) {
+	.cert-banner-card {
+		flex-direction: column;
+		text-align: center;
+		padding: 24px 20px;
+		gap: 16px;
+	}
+	.cert-banner-body h3 {
+		font-size: 18px;
+	}
+}
+
 /* Pricing / Service Plan Cards */
 .our-service .pricing-box {
 	position: relative;
@@ -643,6 +718,12 @@ header.main-header.is-scrolled .navbar {
 .state-image-counter-2 .counter-box:not(.counter-image) {
 	border: 1px solid var(--divider-color);
 	transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.state-image-counter-1,
+.state-image-counter-2 {
+	padding-top: 6px;
+	padding-bottom: 6px;
 }
 
 .state-image-counter-1 .counter-box:not(.counter-image):hover,
@@ -1044,7 +1125,7 @@ header.main-header.is-scrolled .navbar {
 .cpa-how-it-works {
 	background-color: var(--secondary-color);
 	border: 1px solid var(--divider-color);
-	border-radius: 22px;
+	border-radius: 22px 22px 0 0;
 	padding: 22px 26px;
 }
 
@@ -1089,6 +1170,44 @@ header.main-header.is-scrolled .navbar {
 	margin: 0;
 }
 
+.cpa-offer-banner {
+	background: linear-gradient(135deg, var(--primary-color) 0%, #0A3E63 60%, #2B8A84 100%);
+	border-radius: 0 0 22px 22px;
+	padding: 15px 28px;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	justify-content: space-between;
+	gap: 14px;
+}
+
+.cpa-offer-text {
+	color: var(--white-color);
+	font-size: 16px;
+	font-weight: 700;
+	margin: 0;
+}
+
+.cpa-offer-btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	background-color: var(--white-color);
+	color: var(--primary-color);
+	font-size: 14px;
+	font-weight: 700;
+	padding: 10px 18px;
+	border-radius: 8px;
+	transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cpa-offer-btn:hover {
+	background-color: var(--accent-color);
+	color: var(--white-color);
+	transform: translateY(-2px);
+	box-shadow: 0 8px 20px rgba(1, 41, 77, 0.2);
+}
+
 @media only screen and (max-width: 991px) {
 	.cpa-partner-section {
 		padding: 48px 0 8px;
@@ -1104,6 +1223,11 @@ header.main-header.is-scrolled .navbar {
 	}
 	.cpa-how-it-works .col-md-4:last-child .cpa-step-item {
 		margin-bottom: 0;
+	}
+	.cpa-offer-banner {
+		justify-content: center;
+		text-align: center;
+		padding: 16px 20px;
 	}
 }
 
@@ -1127,6 +1251,16 @@ header.main-header.is-scrolled .navbar {
 	.hero.light-bg-section {
 		padding: 48px 0 56px;
 	}
+	.hero-content-footer {
+		display: flex;
+		flex-wrap: wrap;
+		justify-content: center;
+		gap: 12px;
+	}
+	.hero-content-footer .btn-default.btn-highlighted {
+		margin-left: 0;
+		margin-top: 0;
+	}
 	.hero-image {
 		text-align: center;
 	}
@@ -1139,6 +1273,13 @@ header.main-header.is-scrolled .navbar {
 	.our-service .pricing-box {
 		padding: 32px 24px;
 	}
+	.our-service .pricing-box.pricing-box-featured {
+		margin-top: 12px;
+	}
+	.about-image img,
+	.why-choose-image img {
+		width: 100%;
+	}
 }
 
 @media only screen and (max-width: 767px) {
@@ -1149,12 +1290,56 @@ header.main-header.is-scrolled .navbar {
 		font-size: 11px;
 		padding: 7px 14px;
 	}
+	.about-image img,
+	.counter-image img,
+	.state-image-counter-1 .counter-box,
+	.state-image-counter-2 .counter-box,
+	.why-choose-image img,
+	.why-choose-image-box::before {
+		border-radius: 24px;
+	}
+	.counter-image img {
+		object-position: center 25%;
+	}
+	.why-choose-image img {
+		aspect-ratio: 16 / 10;
+		min-height: 220px;
+	}
+	.why-choose-image-box::before {
+		background: linear-gradient(180deg, rgba(1, 41, 77, 0.14) 0%, rgba(1, 41, 77, 0.86) 100%);
+	}
+	.why-choose-content {
+		bottom: 18px;
+		left: 18px;
+		right: 18px;
+	}
+	.why-choose-title h2 {
+		font-size: 22px;
+		line-height: 1.25;
+	}
 	.pricing-plan-price {
 		font-size: 38px;
 	}
 	.service-trust-items {
 		flex-direction: column;
 		gap: 8px;
+	}
+	.human-captcha-box {
+		width: 100%;
+		max-width: 100%;
+	}
+}
+
+@media only screen and (max-width: 479px) {
+	.btn-default {
+		font-size: 15px;
+		padding: 14px 50px 14px 16px;
+	}
+	.cpa-how-it-works {
+		padding: 18px 16px;
+	}
+	.cpa-offer-banner {
+		padding: 14px 16px;
 	}
 }
 

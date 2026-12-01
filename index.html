@@ -92,13 +92,14 @@
                         "areaServed": "US",
                         "availableLanguage": "English"
                     },
-                    "address": {
-                        "@type": "PostalAddress",
-                        "streetAddress": "Site No:B8 SF No: 128, Vilankuruchi",
-                        "addressLocality": "Coimbatore",
-                        "addressRegion": "TN",
-                        "postalCode": "641035",
-                        "addressCountry": "IN"
+                    "hasCredential": {
+                        "@type": "EducationalOccupationalCredential",
+                        "name": "Intuit Academy Bookkeeping Exam",
+                        "credentialCategory": "Bookkeeping Certification",
+                        "recognizedBy": {
+                            "@type": "Organization",
+                            "name": "Intuit Academy"
+                        }
                     },
                     "hasOfferCatalog": {
                         "@type": "OfferCatalog",
@@ -187,7 +188,7 @@
 	<!-- Magnific Popup Core Css File -->
 	<link rel="stylesheet" href="css/magnific-popup.css">
 	<!-- Main Custom Css -->
-	<link href="css/custom.css?v=18" rel="stylesheet" media="screen">
+	<link href="css/custom.css?v=22" rel="stylesheet" media="screen">
 	<script>
 		if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
 			document.documentElement.classList.add('js-ready');
@@ -269,8 +270,8 @@
                             <a href="#services" class="btn-default btn-highlighted">view our services</a>
                         </div>
                         <div class="hero-trust-strip">
+                            <span class="hero-trust-item"><i class="fas fa-certificate" aria-hidden="true"></i> Intuit Academy Certified</span>
                             <span class="hero-trust-item"><i class="fas fa-check-circle" aria-hidden="true"></i> Flat-Rate Monthly Plans</span>
-                            <span class="hero-trust-item"><i class="fas fa-check-circle" aria-hidden="true"></i> Dedicated Bookkeeping Team</span>
                             <span class="hero-trust-item"><i class="fas fa-check-circle" aria-hidden="true"></i> Cancel Anytime</span>
                         </div>
                     </div>
@@ -293,8 +294,8 @@
                         <div class="hero-float-card hero-float-bottom" aria-hidden="true">
                             <div class="hero-float-icon"><i class="fas fa-shield-alt"></i></div>
                             <div class="hero-float-text">
-                                <strong>Encrypted &amp; Confidential</strong>
-                                <span>Protected Bookkeeping Records</span>
+                                <strong>NDA Protected</strong>
+                                <span>Strict Confidentiality Agreements</span>
                             </div>
                         </div>
                     </div>
@@ -321,7 +322,7 @@
                 <div class="col-lg-6">
                     <!-- Section Title Content Start -->
                     <div class="section-title-content wow fadeInUp" data-wow-delay="0.25s">
-                        <p>Welcome to <strong>B LEDGER BOOKKEEPING</strong>, your dedicated partner for streamlined bookkeeping. Managing daily transactions and monthly reconciliations takes time away from running your company. We deliver clean, accurate, audit-ready books tailored to your business.</p>
+                        <p>At <strong>B Ledger Bookkeeping</strong>, we specialize in providing accurate, reliable monthly bookkeeping services for small and medium-sized businesses. From bank and credit card reconciliations to maintaining accurate financial records and preparing clear financial statements, we help business owners stay financially organized and make informed business decisions.</p>
                     </div>
                     <!-- Section Title Content End -->
                 </div>
@@ -383,6 +384,19 @@
                     <!-- About Company Item End -->
                 </div>
             </div>
+
+            <!-- Certification Banner Start -->
+            <div class="cert-banner-card reveal-up" data-delay="120">
+                <div class="cert-badge-wrap">
+                    <img src="images/cert-intuit-bookkeeping.png" width="92" height="92" loading="lazy" alt="Intuit Academy Bookkeeping Exam Certification Badge">
+                </div>
+                <div class="cert-banner-body">
+                    <span class="cert-pill"><i class="fas fa-check-circle" aria-hidden="true"></i> Verified Certification</span>
+                    <h3>Intuit Academy Certified &mdash; Bookkeeping Exam</h3>
+                    <p>Certified in Intuit Academy bookkeeping principles—delivering accurate transaction categorization, clean bank &amp; credit card reconciliations, and dependable monthly financial statements.</p>
+                </div>
+            </div>
+            <!-- Certification Banner End -->
         </div>
     </div>
     <!-- About Section End -->
@@ -518,10 +532,10 @@
              <div class="service-trust-bar reveal-up" data-delay="120">
                 <div class="service-trust-items">
                    <span><i class="fas fa-gift" aria-hidden="true"></i> 1 Month Free for New Customers</span>
+                   <span><i class="fas fa-shield-alt" aria-hidden="true"></i> NDA Protected</span>
                    <span><i class="fas fa-lock" aria-hidden="true"></i> Secure Data Encryption</span>
-                   <span><i class="fas fa-briefcase" aria-hidden="true"></i> Audit-Ready Financials</span>
+                   <span><i class="fas fa-globe" aria-hidden="true"></i> 100% Remote Support</span>
                    <span><i class="fas fa-calendar-check" aria-hidden="true"></i> Cancel Anytime</span>
-                   <span><i class="fas fa-ban" aria-hidden="true"></i> No Contracts</span>
                 </div>
              </div>
         </div>
@@ -547,7 +561,7 @@
             </div>
 
             <div class="row align-items-stretch cpa-feature-row">
-                <div class="col-lg-4 col-md-6">
+                <div class="col-lg-3 col-md-6">
                     <div class="cpa-feature-card reveal-up" data-delay="0">
                         <div class="cpa-feature-head">
                             <div class="cpa-feature-icon"><i class="far fa-star" aria-hidden="true"></i></div>
@@ -559,28 +573,40 @@
                         <p class="cpa-feature-desc">We work behind the scenes. Your firm stays front and center on every report and deliverable.</p>
                     </div>
                 </div>
-                <div class="col-lg-4 col-md-6">
-                    <div class="cpa-feature-card reveal-up" data-delay="100">
+                <div class="col-lg-3 col-md-6">
+                    <div class="cpa-feature-card reveal-up" data-delay="80">
                         <div class="cpa-feature-head">
                             <div class="cpa-feature-icon"><i class="far fa-file-alt" aria-hidden="true"></i></div>
                             <div>
                                 <h3>Tax-Ready Delivery</h3>
-                                <p class="cpa-feature-sub">Reconciled P&amp;L and Balance Sheet</p>
+                                <p class="cpa-feature-sub">Reconciled P&amp;L &amp; Balance Sheet</p>
                             </div>
                         </div>
                         <p class="cpa-feature-desc">Month-end ready financials. Clean, reconciled, accurate — ready for your tax filing and review.</p>
                     </div>
                 </div>
-                <div class="col-lg-4 col-md-12">
-                    <div class="cpa-feature-card reveal-up" data-delay="200">
+                <div class="col-lg-3 col-md-6">
+                    <div class="cpa-feature-card reveal-up" data-delay="160">
                         <div class="cpa-feature-head">
                             <div class="cpa-feature-icon"><i class="fas fa-dollar-sign" aria-hidden="true"></i></div>
                             <div>
                                 <h3>Partner Pricing</h3>
-                                <p class="cpa-feature-sub">Flat $120/mo per client — keep your margin</p>
+                                <p class="cpa-feature-sub">Flat $120/mo per client</p>
                             </div>
                         </div>
-                        <p class="cpa-feature-desc">Simple flat monthly pricing per client. No surprises. You control your markup and client pricing.</p>
+                        <p class="cpa-feature-desc">Simple flat monthly pricing per client — keep your margin. You control your markup and pricing.</p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="cpa-feature-card reveal-up" data-delay="240">
+                        <div class="cpa-feature-head">
+                            <div class="cpa-feature-icon"><i class="fas fa-shield-alt" aria-hidden="true"></i></div>
+                            <div>
+                                <h3>NDA Protected</h3>
+                                <p class="cpa-feature-sub">Strict confidentiality agreements</p>
+                            </div>
+                        </div>
+                        <p class="cpa-feature-desc">Strict confidentiality agreements. Your client data is secure and protected at all times.</p>
                     </div>
                 </div>
             </div>
@@ -622,6 +648,10 @@
                         </div>
                     </div>
                 </div>
+            </div>
+            <div class="cpa-offer-banner reveal-up" data-delay="120">
+                <p class="cpa-offer-text">First Client - First Month FREE for CPA Partners</p>
+                <a href="#contact" class="cpa-offer-btn js-select-plan" data-plan="CPA & Tax Firm Partnership ($120/mo per client)">Become a Partner <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
             </div>
         </div>
     </section>
@@ -971,10 +1001,10 @@
                                                         </div>
                                                     </li>
                                                     <li>
-                                                        <div class="icon"><span class="fas fa-flag"></span></div>
+                                                        <div class="icon"><span class="fas fa-globe"></span></div>
                                                         <div class="text">
-                                                            Site No:B8 SF No: 128,<br>
-                                                            Vilankuruchi, Coimbatore TN 641035.
+                                                            100% Remote Bookkeeping<br>
+                                                            Supporting businesses from any location
                                                         </div>
                                                     </li>
                                                     <li>
